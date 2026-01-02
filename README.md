@@ -33,4 +33,65 @@ Manage your tasks efficiently with a clean UI and a fast backend API.
 ---
 
 ## 📁 Project Structure
+Full_Stack-todo_app/
+│
+├── backend/
+│ ├── main.py # FastAPI app entrypoint
+│ ├── models.py # Database models
+│ ├── schemas.py # Pydantic schemas
+│ └── database.py # Database connection
+│
+├── frontend/
+│ ├── app.py # Streamlit app
+│ ├── style.css # Frontend styling
+│ └── .streamlit/config.toml # Streamlit configuration
+│
+├── .gitignore # Ignore venv, pycache, etc.
+├── requirements.txt # Backend dependencies
+├── frontend/requirements.txt # Frontend dependencies
+└── README.md # Project documentation
 
+
+---
+
+## 💻 Installation
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/your-username/Full_Stack-todo_app.git
+cd Full_Stack-todo_app
+
+2️⃣ Setup Backend
+cd backend
+python -m venv venv
+# Activate virtual environment
+venv\Scripts\activate       # Windows
+# OR
+source venv/bin/activate    # Linux/Mac
+pip install -r requirements.txt
+
+3️⃣ Setup Frontend
+cd ../frontend
+python -m venv venv
+# Activate virtual environment
+venv\Scripts\activate       # Windows
+# OR
+source venv/bin/activate    # Linux/Mac
+pip install -r requirements.txt
+
+▶️ Usage
+Start Backend
+cd backend
+venv\Scripts\activate       # Windows
+uvicorn main:app --reload
+
+
+Backend runs on http://127.0.0.1:8000
+
+Start Frontend
+cd frontend
+venv\Scripts\activate       # Windows
+streamlit run app.py
+
+
+Open http://localhost:8501 in your browser to view the app.
