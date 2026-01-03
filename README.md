@@ -32,28 +32,6 @@ Manage your tasks efficiently with a clean UI and a fast backend API.
 
 ---
 
-## 📁 Project Structure
-Full_Stack-todo_app/
-│
-├── backend/
-│ ├── main.py # FastAPI app entrypoint
-│ ├── models.py # Database models
-│ ├── schemas.py # Pydantic schemas
-│ └── database.py # Database connection
-│
-├── frontend/
-│ ├── app.py # Streamlit app
-│ ├── style.css # Frontend styling
-│ └── .streamlit/config.toml # Streamlit configuration
-│
-├── .gitignore # Ignore venv, pycache, etc.
-├── requirements.txt # Backend dependencies
-├── frontend/requirements.txt # Frontend dependencies
-└── README.md # Project documentation
-
-
----
-
 ## 💻 Installation
 
 ### 1️⃣ Clone the repository
